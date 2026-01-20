@@ -181,6 +181,7 @@ jobs:
         run: |
           ./go java:update
           ./go node:update
+          ./go py:update
           if git diff --staged --quiet; then
             echo "updated=false" >> "$GITHUB_OUTPUT"
           else
